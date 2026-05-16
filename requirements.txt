@@ -1,0 +1,10 @@
+dagshub
+dvc-s3
+dvc 
+scikit-learn
+pandas 
+numpy
+mlflow
+matplotlib
+pyyaml
+python-dotenv

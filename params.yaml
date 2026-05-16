@@ -1,0 +1,18 @@
+data_split:
+  test_size : 0.2
+  val_size : 0.15
+  random_state : 42
+
+train:
+  data: data/processed/train.csv
+  n_estimators : 100
+  model : models/model.pkl
+  random_state : 42
+  max_features : log2
+  max_depth : 5
+
+hyperparam_tuning:
+  n_estimators : [100,150,200]
+  max_depth : [4,5,6]
+  max_features : [log2,sqrt]
+  cv : 5
